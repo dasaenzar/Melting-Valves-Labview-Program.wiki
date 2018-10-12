@@ -1,3 +1,4 @@
+
 Lab on Disk Manual
 
 
@@ -31,7 +32,7 @@ Instruction: Controlling with disk view
 a.	If they didn´t turn on, disconnect the dongle and reset the arduino. This mistake occurs when the communication is not closed correctly (Abort Execution is used instead of the Stop in the program).
 8.	Control the Valves by turning ON and OFF the leds in the disk.
 9.	Click Stop to end the communication (don’t use abort execution)
- 
+ ![Control disk](https://github.com/dasaenzar/Melting-Valves-Labview-Program/blob/master/melting_valves_Labview%20Folder/GUI_control_disk.png)
 
 Instruction: Controlling Disk from File
 1.	Select “From File” in the mode control switch
@@ -41,6 +42,7 @@ a.	Should be a .txt file.
 b.	The format is the next: 20,8000. The first 2 numbers correspond to the expander. The last numbers correspond to the state of the valves. 
 c.	If time wants to be set between the instructions, the time should be entered with a t at the beginning: t,2000. This will create a waiting time of 2 seconds. 
  
+![from file](https://github.com/dasaenzar/Melting-Valves-Labview-Program/blob/master/melting_valves_Labview%20Folder/GUI_controll%20from%20folder.png)
 4.	Select the Com of the USB Dongle
 5.	Put the MAC Address of the device (The MAC address (7C:EC:79:69:6D:AE) was used for testing with the prototype in lab. The address obtained from scan devices should be used.)
 6.	Select the Address Type (obtained from Scan devices. Normally: Public)
